@@ -1,0 +1,26 @@
+LookAlive — install
+====================
+
+1. Double-click  install-unsigned.command
+     • If macOS says it "cannot be opened because it is from an unidentified
+       developer", right-click it → Open → Open. (You only do this once.)
+
+2. It installs LookAlive to your Applications folder and launches it.
+
+3. Click "Allow" when macOS asks for camera access.
+
+4. Look for the eye icon in your menu bar (top-right). Click it for the live
+   preview, stats, and settings.
+
+Notes
+-----
+• Apple Silicon Macs only (M1/M2/M3/M4), macOS 13 or later.
+• 100% on-device — no video is ever recorded, saved, or sent anywhere.
+• Pause or quit anytime from the eye icon → gear (settings).
+
+Why the security prompt?
+------------------------
+This app is signed locally rather than through Apple's paid notarization
+program, so macOS asks you to confirm the first launch. The installer clears
+that flag for you; the right-click → Open step above is only needed if you
+launch the installer itself straight from a download.

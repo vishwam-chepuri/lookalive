@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>LookAlive</string>
+    <key>CFBundleDisplayName</key>
+    <string>LookAlive</string>
+    <key>CFBundleExecutable</key>
+    <string>LookAlive</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.vishwam.LookAlive</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <!-- Menu-bar-only agent: no Dock icon, no main window. -->
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSCameraUsageDescription</key>
+    <string>LookAlive uses the built-in camera on-device to tell when you are at your desk but looking away from the screen. Video is analyzed in memory and is never recorded, saved, or sent anywhere.</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>On-device only. No data leaves this Mac.</string>
+</dict>
+</plist>

@@ -1,0 +1,8 @@
+.build/
+dist/
+*.app/
+DerivedData/
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+Package.resolved
